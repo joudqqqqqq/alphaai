@@ -1,0 +1,7 @@
+{
+  "name": "StyleSwap AI",
+  "description": "An AI-powered fashion editor that allows users to upload photos and instantly change outfits using Gemini's advanced image editing capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
